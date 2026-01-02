@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <title>Amircoder | bot dev</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    @font-face {
+      font-family:'AmirFont';
+      src:url('https://holobot.ir/font.ttf') format('truetype');
+    }
+
+    body{margin:0;font-family:'AmirFont',Tahoma,sans-serif;
+      background:linear-gradient(135deg,#0d0d0d,#1a1a1a);
+      color:#eaeaea;line-height:1.6;}
+
+    nav{background:rgba(255,255,255,.05);backdrop-filter:blur(10px);
+      display:flex;justify-content:space-around;
+      padding:10px;position:sticky;top:0;
+      border-bottom:1px solid rgba(255,255,255,.1);}
+    nav a{color:#eaeaea;text-decoration:none;font-size:.95em;}
+    nav a:hover{color:#00f2fe;}
+
+    .hero{text-align:center;padding:40px 15px;}
+    .hero h1{font-size:1.8em;color:#fff;
+      text-shadow:0 0 15px rgba(0,242,254,.7);}
+    .hero p{font-size:.9em;color:#ccc;margin-top:8px;}
+
+    .container{display:flex;flex-direction:column;
+      gap:20px;padding:20px;}
+    .card{background:rgba(255,255,255,.05);
+      border-radius:15px;backdrop-filter:blur(12px);
+      padding:20px;text-align:center;
+      box-shadow:0 0 15px rgba(0,242,254,.15);}
+    .card h2{margin-bottom:15px;color:#fff;font-size:1.1em;}
+    img{max-width:100%;border-radius:10px;margin-bottom:15px;
+      box-shadow:0 0 20px rgba(0,242,254,.25);}
+
+    .btn{display:block;background:rgba(255,255,255,.08);
+      color:#fff;padding:10px;margin:8px auto;
+      border-radius:25px;text-decoration:none;
+      font-size:.9em;border:1px solid rgba(0,242,254,.4);
+      transition:.3s;}
+    .btn:hover{background:rgba(0,242,254,.3);
+      box-shadow:0 0 15px rgba(0,242,254,.6);color:#000;}
+
+    footer{text-align:center;padding:20px;color:#888;
+      border-top:1px solid rgba(255,255,255,.1);
+      font-size:.8em;}
+    footer span{color:#00f2fe;text-shadow:0 0 8px #00f2fe;}
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#intro">معرفی</a>
+    <a href="#bots">ربات‌ها</a>
+    <a href="#contact">تماس</a>
+  </nav>
+
+  <div class="hero">
+    <h1>Amircoder</h1>
+    <p>𝙻𝚘𝚟𝚎ꨄ︎/> : 𝚙𝚢𝚝𝚑𝚘𝚗</p>
+  </div>
+
+  <div class="container">
+    <div class="card" id="intro">
+      <h2>🎀امیر کدر</h2>
+      <img src="https://holobot.ir/Amircoder.png" alt="Amir Coder">
+      <a href="https://rubika.ir/Me_aMir_code" class="btn">آیدی امیر کدر</a>
+      <a href="https://rubika.ir/Me_aMir_code" class="btn">کانال امیر کدر</a>
+    </div>
+
+    <div class="card" id="bots">
+      <h2>ربات‌های فعال</h2>
+      <a href="https://rubika.ir/Timi_bot" class="btn">ربات مدیریت گروه رایگان 🟢</a>
+      <a href="https://rubika.ir/Google_music_bot" class="btn">ربات سرچ موزیک 🟢</a>
+      <a href="https://rubika.ir/FollowFree_Bot" class="btn">ربات فالوور رایگان 🟢</a>
+    </div>
+  </div>
+
+  <footer id="contact">
+  <span>Amircoder</span> طراحی و توسعه توسط 
+  </footer>
+
+</body>
+</html>
